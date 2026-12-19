@@ -1,87 +1,53 @@
-<div align="center">
-
-[![English](https://img.shields.io/badge/lang-English-6e7681?style=for-the-badge)](README.md)
-[![Português](https://img.shields.io/badge/lang-Portugu%C3%AAs-2ea44f?style=for-the-badge)](README.pt-BR.md)
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Gabriel+Lopes+%7C+maralto-js;Dev+back-end+%7C+Java+21;Minecraft+Plugins+%7C+Java+Dev" alt="Typing SVG" />
-
-[![Discord](https://img.shields.io/badge/Discord-maraltinho-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/maraltinho)
-[![Email](https://img.shields.io/badge/Email-gabriellopesraio%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabriellopesraio@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-maralto--js-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maralto-js)
-
-</div>
-
----
-
-## 🎮 Sobre mim
-
-Dev Back-End especializado em **Minecraft Java plugins**.
-
-> *"Se eu penso em algo eu consigo criar ele."*
-
----
-
-## 🔧 Stack & Tecnologias
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
-
----
-
-## ⚔️ Projetos em Destaque
-
----
-
-### ✦ [CombatForge](https://github.com/maralto-js/CombatForge)
-> Engine de combate e XP baseada em nível para servidores RPG · Paper 1.21+ · v2.0.0 · **MIT**
-
-- 🆓 **Grátis e open source:** sem license key, sem paywall, sem telemetria
-- 🎖️ **XP por nível:** razão mob/player com clamp, anti-farm progressivo e penalidade de overlevel
-- ⚔️ **Dano escalável:** melee e ranged com fórmulas independentes e clamp configurável
-- 🏆 **Ranking de jogadores:** placar all-time de kills e XP + placeholders para scoreboard
-- 🔌 **Plug-and-play:** MMOCore · MythicMobs · LevelledMobs · PlaceholderAPI — todos **opcionais**
-- 🌍 **3 idiomas:** Inglês, Português e Espanhol
-- 🧩 **API pública:** evento `CombatXpGainEvent` cancelável para outros plugins
-
----
-
-### ✦ [LetterForge](https://github.com/maralto-js/LetterForge)
-> Sistema de cartas imersivo para roleplay em Minecraft Java 1.21+
-
-- 📬 **Escrever & Receber:** Interface completa dentro do jogo
-- 🖼️ **Suporte a Imagens:** URL ou upload direto
-- 🔐 **Permissões:** Sistema granular (IMPORTANTE, OFICIAL, etc)
-- 💾 **Persistência:** Dados salvos entre reinicializações
-- 🎨 **Customizável:** Interface inteira via YAML
-
----
-
-### ✦ [minecraft-statusbot](https://github.com/maralto-js/minecraft-statusbot)
-> Bot Discord com painel auto-atualizável de status do servidor Minecraft · Python · MIT
-
-- 📡 **Embed em tempo real:** Status, players online, versão e ping a cada 30s
-- 🔧 **Zero código:** Configuração 100% via slash commands (`/setstatus`, `/setip`, `/settext`...)
-- 🔊 **Canais de voz dinâmicos** com contagem de players atualizada automaticamente
-- ☁️ **Deploy gratuito:** Discloud · Render · Oracle Cloud
-
----
-
-## 🏆 Como trabalho?
-
-- ⚡ Crio sistemas que melhoram a **experiência do jogador**
-- 🛠️ Código limpo, modular e extensível
-- 🎮 Inspiração em **ARPGs modernos** e **Mods Nostálgicos** (Diablo, Mo'Creatures)
-- 🤝 Colaboração e feedback da comunidade
-
----
+<!--
+  README do perfil — github.com/maralto-js
+  Repositório: maralto-js/maralto-js → arquivo: README.pt-BR.md (Português)
+  Versão em inglês: README.md
+  Assets em assets/ do mesmo repositório.
+-->
 
 <div align="center">
-
-**Dev** • *Building immersive gaming experiences, one plugin at a time*
-
+  <img src="./assets/banner.png" width="100%" alt="Maralto Studios — Gabriel Lopes, Desenvolvedor Back-End" />
 </div>
+
+# Gabriel Lopes — Desenvolvedor Back-End
+
+**Java & Python · plugins Minecraft, bots Discord e automação · remoto (UTC−3)**  
+[maraltostudios.pages.dev](https://maraltostudios.pages.dev/pt/) · [LinkedIn](https://www.linkedin.com/in/gabriel-lopes-294818379/) · [maraltostudios.js@gmail.com](mailto:maraltostudios.js@gmail.com) · [Discord](https://discord.com/users/maraltinho)
+
+`Java` `Python` `JavaScript` `SQL` `Paper 1.21+` `discord.py` `Node.js` `PostgreSQL` `Supabase` `Flutter/Dart`
+
+[English](README.md) · [Português](README.pt-BR.md)
+
+## Projetos
+
+Cinco sistemas com vídeo de demonstração no portfólio. Rótulos: `cliente` (código privado; case público com dados fictícios), `open source` (código público com licença) e `código público` (código disponível para leitura).
+
+| Projeto | Problema → prova | Stack e links |
+|---|---|---|
+| [<img src="./assets/central-dos-players-01.jpg" width="260" alt="Card de apresentação do Central dos Players com perfil fictício">](https://maraltostudios.pages.dev/pt/work/central-dos-players/)<br>**[01 · Central dos Players](https://maraltostudios.pages.dev/pt/work/central-dos-players/)**<br>`cliente` | Onboarding manual de centenas de membros por semana → bot com card de perfil 1000×560, feed social com curtidas e threads, espaços VIP e 16 comandos de staff com permissão própria. | `Python` `PostgreSQL` `Pillow` `Components V2`<br>[Vídeo e case](https://maraltostudios.pages.dev/pt/work/central-dos-players/)<br>[Repo do case](https://github.com/maralto-js/central-dos-players) |
+| [<img src="./assets/minecraft-statusbot-01.jpg" width="260" alt="Painel de status do minecraft-statusbot com servidor fictício">](https://maraltostudios.pages.dev/pt/work/minecraft-statusbot/)<br>**[02 · minecraft-statusbot](https://maraltostudios.pages.dev/pt/work/minecraft-statusbot/)**<br>`open source · MIT` | Staff respondia o status do servidor o dia inteiro → painel no Discord atualizado a cada 30 s com jogadores online, ping, versão e canais de voz dinâmicos; configuração só por slash commands, sem editar arquivo. | `Python` `discord.py` `MIT`<br>[Vídeo e case](https://maraltostudios.pages.dev/pt/work/minecraft-statusbot/)<br>[Código](https://github.com/maralto-js/minecraft-statusbot) |
+| [<img src="./assets/desktop-organizer-01.jpg" width="260" alt="Janela do desktop-organizer com plano de organização e dados fictícios">](https://maraltostudios.pages.dev/pt/work/desktop-organizer/)<br>**[03 · desktop-organizer](https://maraltostudios.pages.dev/pt/work/desktop-organizer/)**<br>`código público` | Automação com IA que mexe em arquivos sem pedir licença → o Ollama só propõe; o programa mostra o plano, pede confirmação, registra journal e desfaz. `--dry-run`, 57 testes e nenhum caminho de código que apague arquivo. | `Python` `Ollama` `Tkinter`<br>[Vídeo e case](https://maraltostudios.pages.dev/pt/work/desktop-organizer/)<br>[Código](https://github.com/maralto-js/desktop-organizer) |
+| [<img src="./assets/reboque-01.jpg" width="260" alt="Tela de serviços do Reboque com dados fictícios">](https://maraltostudios.pages.dev/pt/work/reboque/)<br>**[04 · Reboque](https://maraltostudios.pages.dev/pt/work/reboque/)**<br>`cliente` | Chamados de guincho no WhatsApp copiados à mão para a planilha de cada seguradora → app que lê 7 formatos, preenche o `.xlsx` original preservando fórmulas e fecha o financeiro de dois CNPJs. 213 testes e backup cifrado com restore testado. | `JavaScript` `Supabase` `PostgreSQL` `Cloudflare Pages` `Workers AI`<br>[Vídeo e case](https://maraltostudios.pages.dev/pt/work/reboque/)<br>[Repo do case](https://github.com/maralto-js/reboque) |
+| [<img src="./assets/mascote-01.jpg" width="260" alt="Tela de tarefas do Mascote com o Capi e dados de exemplo">](https://maraltostudios.pages.dev/pt/work/mascote/)<br>**[05 · Mascote](https://maraltostudios.pages.dev/pt/work/mascote/)**<br>`código público` | Rotina espalhada entre tarefas, leitura e foco → app Android que roda tudo no aparelho: tarefas, leitor de PDF com meta diária, bloqueio de apps até a meta e o Capi vetorial. 23 builds e 74 testes. | `Flutter` `Dart` `Drift / SQLite` `Kotlin` `pdfrx`<br>[Vídeo e case](https://maraltostudios.pages.dev/pt/work/mascote/)<br>[Código](https://github.com/maralto-js/mascote-rotina) |
+
+## Plugins fora da vitrine
+
+- **[CombatForge](https://github.com/maralto-js/CombatForge)** · `open source · MIT` — motor de combate e XP por nível para Paper 1.21+: anti-farm por janela deslizante, ranking global, API pública com evento cancelável e textos em PT, EN e ES.
+- **[LetterForge](https://github.com/maralto-js/LetterForge)** · `open source · MIT` — sistema de cartas para roleplay em Minecraft 1.21+: interface completa no jogo, imagens por URL ou upload, permissões por nível, persistência em SQLite e tudo configurável em YAML.
+
+## Sobre
+
+Construo o back-end de comunidades digitais: plugins, bots e automações que rodam 24/7, com código modular, configurável e testado. Trabalho principalmente com Java (Paper 1.21+) e Python (discord.py), integrando APIs HTTP/REST, PostgreSQL e deploy em nuvem.
+
+- **Entrega de ponta a ponta** — da modelagem do banco e das regras de negócio ao deploy, painel administrativo e documentação de entrega.
+- **Feito para quem opera** — validação de entrada, logs, journal de operações e configuração que dispensa editar código.
+- **Background analítico** — bacharel em Ciências Biológicas (2019–2022), autor do sistema de RPG Phobos (2023–2025) e mais de 10 anos em rotina administrativa e financeira.
+
+Maralto Studios é a marca sob a qual projeto e assino meus trabalhos: código que o cliente consegue manter depois que eu saio da sala.
+
+---
+
+**Aberto a oportunidades remotas de back-end e a projetos freelance** de bots, plugins e automações.  
+[maraltostudios.js@gmail.com](mailto:maraltostudios.js@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabriel-lopes-294818379/) · [Portfólio](https://maraltostudios.pages.dev/pt/)
+
+<sub>Maralto Studios · Gabriel Lopes · Itaboraí, RJ — UTC−3</sub>
